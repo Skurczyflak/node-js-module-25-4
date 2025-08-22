@@ -10,14 +10,14 @@ const App = () => {
   const audioElement = new Audio('./sounds/bell.wav');
   const visibleTimer = useMemo(() => formatTime(time), [time])
 
-  function str_pad_left(string, pad, length) {
+  function strPadLeft(string, pad, length) {
     return (new Array(length + 1).join(pad) + string).slice(-length);
   }
 
   function formatTime(secTime){
     const minutes = Math.floor(secTime / 60);
     const seconds = secTime - minutes * 60;
-    const finalTime = str_pad_left(minutes, '0', 2) + ':' + str_pad_left(seconds, '0', 2);
+    const finalTime = strPadLeft(minutes, '0', 2) + ':' + strPadLeft(seconds, '0', 2);
     return finalTime
   }
 
