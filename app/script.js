@@ -53,6 +53,9 @@ const App = () => {
 
   return (
     <div>
+      <header className='topbar'>
+        <button className="btn btn-close" onClick={closeApp}>X</button>
+      </header>
       <h1>Protect your eyes</h1>
       {status === "off" && <div className='desc'>
         <p>According to optometrists in order to save your eyes, you should follow the 20/20/20. It means you should to rest your eyes every 20 minutes for 20 seconds by looking more than 20 feet away.</p>
@@ -65,7 +68,6 @@ const App = () => {
       </div>}
       {status === "off" && <button className="btn" onClick={startTimer}>Start</button>}
       {status != "off" && <button className="btn" onClick={stopTimer}>Stop</button>}
-      <button className="btn btn-close" onClick={closeApp}>X</button>
     </div>
   )
 };

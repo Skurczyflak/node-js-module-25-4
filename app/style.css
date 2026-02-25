@@ -17,6 +17,14 @@ p {
   font-size: 0.8rem;
 }
 
+.topbar {
+  cursor: move;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  -webkit-app-region: drag;
+}
+
 .btn {
   background: #0064e7;
   border: none;
@@ -42,12 +50,10 @@ p {
   border-radius:  50%;
   border: none;
   font-size: 20px;
-  position: absolute;
-  top: 20px;
-  right: 20px;
   padding: 6px 14px;
   opacity: 0.8;
   margin: 0;
+  -webkit-app-region: no-drag
 }
 
 .timer {

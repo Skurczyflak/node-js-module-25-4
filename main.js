@@ -13,7 +13,7 @@ function main() {
     },
     frame: false,
     width: 520,
-    height: 650,
+    height: 675,
   })
 
   // load app/index.html as the window content
